@@ -1,0 +1,1 @@
+<template><section id="contacts" class="py-16 lg:py-24"><div class="max-w-7xl mx-auto px-4"><h2 class="font-serif text-3xl font-semibold">Контакты</h2><p class="mt-4 text-[#6B655D]">Контакты не подтверждены. Это демонстрационный сайт; связь со специалистом не подключена.</p></div></section></template>
